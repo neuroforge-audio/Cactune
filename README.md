@@ -1,6 +1,8 @@
 # CACTUNE
 
-**The Prickly Vocal Synthesizer** — instrument vocal synthétique en C++ et JUCE, VST3 et Standalone pour Linux x86_64. Aucun échantillon préenregistré, aucun DSP propriétaire.
+![alt text](image.png)
+
+**CACTUNE** — instrument vocal synthétique en C++ et JUCE, VST3 et Standalone pour Linux x86_64. Aucun échantillon préenregistré, aucun DSP propriétaire.
 
 ## Compilation
 
