@@ -1,0 +1,4 @@
+/build*/
+/Builds/LinuxMakefile/build/
+/Builds/LinuxMakefile/pre_build/
+*.wav
